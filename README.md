@@ -1,10 +1,10 @@
 # Privacy Policy for CCCompanion
 
 **Extension Name:** CCCompanion  
-**Version:** 5.1.75  
+**Version:** 6.0.3  
 **Publisher:** Tayseer Al-Tufaif  
 **Contact:** [t_tufaif@hotmail.com](mailto:t_tufaif@hotmail.com)  
-**Last Updated:** November 29, 2026  
+**Last Updated:** December 1, 2026  
 **Live Policy Page:** [https://tal-tufaif.github.io/privacy-policy/](https://tal-tufaif.github.io/privacy-policy/)
 
 ---
