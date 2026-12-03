@@ -1,10 +1,10 @@
 # Privacy Policy for CCCompanion
 
-**Extension Name:** CCCompanion  
-**Version:** 6.0.3  
+**Extension Name:** CCCompanion / CCCAdmin  
+**Version:** 6.0.32  
 **Publisher:** Tayseer Al-Tufaif  
 **Contact:** [t_tufaif@hotmail.com](mailto:t_tufaif@hotmail.com)  
-**Last Updated:** December 1, 2026  
+**Last Updated:** December 4, 2026  
 **Live Policy Page:** [https://tal-tufaif.github.io/privacy-policy/](https://tal-tufaif.github.io/privacy-policy/)
 
 ---
@@ -19,6 +19,7 @@ CCCompanion's single purpose is to streamline repetitive outpatient clinical doc
 * **Raqeem Health Information System (HIS):** `https://moh.raqeem.sa/*`, `https://raqeem.anat.sa/*`
 * **Wasfaty E-Prescription Portal:** `https://pp.wasfaty.sa/*`, `https://wasfatypp.moh.gov.sa/*`
 * **Eastern Health Cluster (EHC) Clinical Forms / REDCap:** `https://tforms.ehc.med.sa/*`, `https://*.ehc.med.sa/*`
+* **EHC Primary Health Care Directory API (CCCAdmin edition):** `https://api.airtable.com/*` (read-only lookup of open EHC Primary Health Care clinic names)
 * **Authorized Institutional Analytics Dashboards:** `http://taamanalytics.ehc.med.sa/*`, `https://taamanalytics.ehc.med.sa/*`, `https://metabase.ehcdhn.online/*`, `https://app.powerbi.com/*`
 
 ---
