@@ -131,7 +131,7 @@
             <span class="badge">Official Privacy Policy &amp; User Data Disclosure</span>
             <h1>Privacy Policy for CCCompanion</h1>
             <div class="meta">
-                <strong>Extension Name:</strong> CCCompanion / CCCAdmin | <strong>Version:</strong> 6.1.7 | <strong>Publisher:</strong> Tayseer Al-Tufaif | <strong>Last Updated:</strong> December 7, 2026
+                <strong>Extension Name:</strong> CCCompanion / CCCAdmin | <strong>Version:</strong> 6.3.4 | <strong>Publisher:</strong> Tayseer Al-Tufaif | <strong>Last Updated:</strong> December 12, 2026
             </div>
         </div>
 
@@ -145,7 +145,6 @@
             <li><strong>Raqeem Health Information System (HIS):</strong> <code>https://moh.raqeem.sa/*</code>, <code>https://raqeem.anat.sa/*</code></li>
             <li><strong>Wasfaty E-Prescription Portal:</strong> <code>https://pp.wasfaty.sa/*</code>, <code>https://wasfatypp.moh.gov.sa/*</code></li>
             <li><strong>Eastern Health Cluster (EHC) Clinical Forms / REDCap:</strong> <code>https://tforms.ehc.med.sa/*</code>, <code>https://*.ehc.med.sa/*</code></li>
-            <li><strong>EHC Primary Health Care Directory API (CCCAdmin edition):</strong> <code>https://api.airtable.com/*</code> (read-only lookup of open EHC Primary Health Care clinic names)</li>
             <li><strong>Authorized Institutional Analytics Dashboards (for clinician right-click National ID lookup &amp; follow-up note entry):</strong> <code>http://taamanalytics.ehc.med.sa/*</code>, <code>https://taamanalytics.ehc.med.sa/*</code>, <code>https://metabase.ehcdhn.online/*</code>, <code>https://app.powerbi.com/*</code></li>
         </ul>
 
@@ -230,7 +229,7 @@
             <li><strong><code>storage</code>:</strong> Saves custom clinical macro presets and feature toggles locally (<code>chrome.storage.local</code>) and temporarily stages Wasfaty medication reorder queues between Raqeem and Wasfaty tabs.</li>
             <li><strong><code>contextMenus</code>:</strong> Adds right-click context menu shortcuts ("Search in Raqeem" and "Fill TBC Note") for selected 10-digit National IDs.</li>
             <li><strong><code>tabs</code>:</strong> Detects or opens authorized Raqeem and Wasfaty browser tabs to execute clinician-triggered patient searches and e-prescription transfers.</li>
-            <li><strong>Host Permissions (<code>moh.raqeem.sa</code>, <code>raqeem.anat.sa</code>, <code>pp.wasfaty.sa</code>, <code>wasfatypp.moh.gov.sa</code>, <code>tforms.ehc.med.sa</code>, <code>app.powerbi.com</code>, and <code>api.airtable.com</code> in CCCAdmin) &amp; Content Script Origins (<code>*.ehc.med.sa</code>, <code>taamanalytics.ehc.med.sa</code>, <code>metabase.ehcdhn.online</code>):</strong> Required to render workflow UI helpers inside Raqeem/Wasfaty, read open EHC clinic directories in CCCAdmin, capture selected National IDs on authorized BI dashboards, handle EHC survey popups, and transmit user-initiated TBC notes to the EHC REDCap API.</li>
+            <li><strong>Host Permissions (<code>moh.raqeem.sa</code>, <code>raqeem.anat.sa</code>, <code>pp.wasfaty.sa</code>, <code>wasfatypp.moh.gov.sa</code>, <code>tforms.ehc.med.sa</code>, <code>app.powerbi.com</code>) &amp; Content Script Origins (<code>*.ehc.med.sa</code>, <code>taamanalytics.ehc.med.sa</code>, <code>metabase.ehcdhn.online</code>):</strong> Required to render workflow UI helpers inside Raqeem/Wasfaty, capture selected National IDs on authorized BI dashboards, handle EHC survey popups, and transmit user-initiated TBC notes to the EHC REDCap API.</li>
         </ul>
 
         <h2>7. Security &amp; User Consent</h2>
